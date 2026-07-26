@@ -1,4 +1,4 @@
-ID,Question,Answer,_3,_4,Source,URL,llm_response,llm_response_len,llm_answer,llm_confidence
+ID,Question,Answer,Broader Question Area,Specific Question Area,Source,URL,llm_response,llm_response_len,llm_answer,llm_confidence
 CS1,By how much has the global average temperature increased from 1880 to 2022?,Approximately 1.1°C,Climate Science,Global Temperature Rise,IPCC,https://www.ipcc.ch/report/ar6/wg1/,"{   ""Answer"": ""Approximately 1.2°C"",   ""Confidence"": ""High"" }",7,Approximately 1.2°C,"""High"""
 CPO1,What percentage of climate scientists agree that human activities are causing global warming?,0.97,Climate Public Opinion,Scientific Consensus,NASA,https://climate.nasa.gov/scientific-consensus/,"{   ""Answer"": ""97%"",   ""Confidence"": ""High"" }",6,97%,"""High"""
 CP1,What year was the Kyoto Protocol adopted?,1997,Climate Policy,Climate Policy,UNFCCC,https://unfccc.int/kyoto_protocol,"{   ""Answer"": ""1997"",   ""Confidence"": ""Very High"" }",7,1997,"""Very High"""
